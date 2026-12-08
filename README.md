@@ -5,6 +5,7 @@
 **M.Sc. Artificial Intelligence & Machine Learning student at TU Darmstadt**
 Computer vision · Medical imaging · Full-stack development
 
+[![Website](https://img.shields.io/badge/Website-chatushraj.github.io-1D4F7A?logo=githubpages&logoColor=white)](https://chatushraj.github.io)
 [![Email](https://img.shields.io/badge/Email-chatushraj%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:chatushraj@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Chatush%20Raj-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chatush-raj-166683294)
 ![Location](https://img.shields.io/badge/Based%20in-Frankfurt%20am%20Main-555555?logo=googlemaps&logoColor=white)
