@@ -25,7 +25,7 @@ Computer vision · Medical imaging · Full-stack development
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**Knee OA Severity Grading**](https://github.com/ChatushRaj/OA_Detection) | KL-grade classification of knee X-rays with EfficientNetV2-S + a multi-scale attention module (80.15 % accuracy), shipped as a clinical-style web + mobile app. *IconDeepCom 2026.* | PyTorch · Flask · Next.js · React Native |
+| [**Knee OA Severity Grading**](https://github.com/ChatushRaj/OA_Detection) | KL-grade classification of knee X-rays with EfficientNetV2-S + a multi-scale attention module (80.40 % accuracy), shipped as a clinical-style web + mobile app. *IconDeepCom 2026.* | PyTorch · Flask · Next.js · React Native |
 | [**CampusOS**](https://github.com/ChatushRaj/CampusOS) | Full-stack campus platform — feed, notices, placements, events, marketplace and role-based dashboards. 35-table MySQL schema, 96 automated tests, CI. | React · TypeScript · Express · Drizzle · MySQL |
 | [**PCB Defect Detection**](https://github.com/ChatushRaj/PCB-Defect-Detection) | YOLOv5s detector for six PCB manufacturing defects, from XML annotations to trained model with per-class mAP analysis. | PyTorch · YOLOv5 · OpenCV |
 | [**PetMate**](https://github.com/ChatushRaj/Pet-Mate) | Pet adoption and rescue management platform with JWT role-based access for admins, rescue orgs and pet centres. | React · Express · MySQL |
