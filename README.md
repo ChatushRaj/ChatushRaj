@@ -26,8 +26,9 @@ Computer vision · Medical imaging · Full-stack development
 | Project | What it is | Stack |
 |---|---|---|
 | [**Knee OA Severity Grading**](https://github.com/ChatushRaj/OA_Detection) | KL-grade classification of knee X-rays with EfficientNetV2-S + a multi-scale attention module (80.40 % accuracy), shipped as a clinical-style web + mobile app. *IconDeepCom 2026.* | PyTorch · Flask · Next.js · React Native |
+| [**RetinaScan OCT (Diabetic Retinopathy)**](https://github.com/ChatushRaj/Diabetic-Retinopathy) | Classifies retinal OCT scans as diabetic macular edema, CNV, drusen or normal with MobileNetV2 (99.17 % test accuracy), in a Flask + Next.js clinical dashboard. *IEEE ICDICI 2025.* | TensorFlow · Flask · Next.js |
 | [**CampusOS**](https://github.com/ChatushRaj/CampusOS) | Full-stack campus platform — feed, notices, placements, events, marketplace and role-based dashboards. 35-table MySQL schema, 96 automated tests, CI. | React · TypeScript · Express · Drizzle · MySQL |
-| [**PCB Defect Detection**](https://github.com/ChatushRaj/PCB-Defect-Detection) | YOLOv5s detector for six PCB manufacturing defects, from XML annotations to trained model with per-class mAP analysis. | PyTorch · YOLOv5 · OpenCV |
+| [**PCB Defect Detection**](https://github.com/ChatushRaj/PCB-Defect-Detection) | YOLOv5s detector for six PCB manufacturing defects, from XML annotations to a trained model and a web inspection app. | PyTorch · YOLOv5 · Flask |
 | [**PetMate**](https://github.com/ChatushRaj/Pet-Mate) | Pet adoption and rescue management platform with JWT role-based access for admins, rescue orgs and pet centres. | React · Express · MySQL |
 | [**Stock Management System**](https://github.com/ChatushRaj/Stock-Management-System) | Desktop inventory, billing and supplier app with transactional checkout and a hand-built modern Swing UI. | Java · Swing · JDBC · MySQL |
 
